@@ -1,1 +1,1 @@
-Welcome to the uala-react-forms wiki!
+[Git workflow and NPM publish](https://github.com/uala/uala-react-forms/wiki/Git-workflow-and-NPM-publish)
