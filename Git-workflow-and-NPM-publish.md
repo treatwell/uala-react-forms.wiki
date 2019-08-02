@@ -14,7 +14,7 @@
 4. Add changes if needed, and commit to release branch.
 5. Open a PR from release branch to master and ask for a review.
 6. Merge Changes into master and tag with version name (es v1.0.0).
-7. Delete release branch.
-8. Locally pull master and run `$ npm publish`.
-9. Open a PR from master to develop and merge.
+7. Locally pull master and run `$ npm publish`.
+8. Open a PR from release branch to develop and merge.
+9. Delete release branch.
 
